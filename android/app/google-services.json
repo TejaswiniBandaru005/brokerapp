@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "350438042875",
+    "project_id": "brokerapp-b3279",
+    "storage_bucket": "brokerapp-b3279.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:350438042875:android:6644c7227c5602a587d45e",
+        "android_client_info": {
+          "package_name": "com.example.brokerapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDU9EEyNbNzqDWLyDID8qosAhX6j53lj3w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
